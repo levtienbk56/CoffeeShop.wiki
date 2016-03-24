@@ -8,5 +8,3 @@
 > The shop is very famous and growing very fast, there are thousands of coffee lovers comming to enjoy YuckyCofffee's super delicious coffee every day. In order to make the shop's business more effective, the shop owner thinks they need a software that helps customers to order coffee automatically and helps the shop's staff to calculate the price of coffee and additional condiments quickly. 
 
 > Design and build an OO software for the shop? Bear in mind that the software needs to be easy to extend since the numbers of coffee types and condiment types will increase.
-
-***
