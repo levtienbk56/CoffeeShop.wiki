@@ -1,37 +1,39 @@
 
 ---
-##### user table 
+##### users table 
 
 |name|datatype|size|NULL|index|
 |:---|:---|:---|:---|:---|
-|user_id|int| |not NULL|PK|
-|username|varchar|20|not NULL| |
+|username|varchar|20|not NULL|PK|
 |password|varchar|20|not NULL| |
 |enable|boolean||| |
 |role|varchar|10|not NULL||
 ---
 
-##### coffee table 
+##### coffees table 
 |name|datatype|size|NULL|index|
 |:---|:---|:---|:---|:---|
-|id|int| |not NULL|PK|
+|coffees_id|int| |not NULL|PK|
 |name|varchar|20|not NULL| |
 |price|varchar|20|not NULL| |
-|opt|varchar|2000|||
+|enable|boolean||||
 ---
 
-##### condiment table
+##### condiments table
 |name|datatype|size|NULL|index|
 |:---|:---|:---|:---|:---|
-|id|int| |not NULL|PK|
+|condiments_id|int| |not NULL|PK|
 |name|varchar|20|not NULL| |
 |price|varchar|20|not NULL| |
+|enable|boolean||||
 ---
 
-##### order
+##### orders
 |name|datatype|size|NULL|index|
 |:---|:---|:---|:---|:---|
-|id|int| |not NULL|PK|
+|orders_id|int| |not NULL|PK|
+|username|varchar|20|not NULL|FK|
+
 |time|timestamp||not NULL| |
 |price|money|20|not NULL| |
 ---
