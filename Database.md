@@ -28,15 +28,32 @@
 |enable|boolean||||
 ---
 
-##### orders
+##### orders table
 |name|datatype|size|NULL|index|
 |:---|:---|:---|:---|:---|
 |orders_id|int| |not NULL|PK|
 |username|varchar|20|not NULL|FK|
-
 |time|timestamp||not NULL| |
-|price|money|20|not NULL| |
+|total|double||not NULL| |
 ---
 
+##### cups table
+|name|datatype|size|NULL|index|
+|:---|:---|:---|:---|:---|
+|cups_id|int| |not NULL|PK|
+|orders_id|int||not NULL|FK|
+|coffees_id|int||not NULL|FK|
+|condiments|varchar|20|not NULL| |
+|price|double||not NULL| |
+---
 
+##### events table 
+|name|datatype|size|NULL|index|
+|:---|:---|:---|:---|:---|
+|events_id|int| |not NULL|PK|
+|title|varchar|200|not NULL| |
+|start|timestamp||not NULL| |
+|end|timestamp||not NULL||
+|color|varchar|20|||
+---
 
