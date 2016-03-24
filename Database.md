@@ -4,9 +4,10 @@
 
 |name|datatype|size|NULL|index|
 |:---|:---|:---|:---|:---|
-|id|int| |not NULL|PK|
+|user_id|int| |not NULL|PK|
 |username|varchar|20|not NULL| |
 |password|varchar|20|not NULL| |
+|enable|boolean||| |
 |role|varchar|10|not NULL||
 ---
 
