@@ -10,8 +10,3 @@
 > Design and build an OO software for the shop? Bear in mind that the software needs to be easy to extend since the numbers of coffee types and condiment types will increase.
 
 ***
-##### pages:
-* order page
-* login page
-* edit items menu page
-* analystic page
